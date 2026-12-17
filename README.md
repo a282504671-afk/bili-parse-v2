@@ -2,6 +2,21 @@
 
 All-platform video parser foundation ("platform hodgepodge"). This repository is the shared source for the dedicated platform APIs and is separate from the frozen `bili-parse` production deployment.
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fa282504671-afk%2Fbili-parse-v2&project-name=bili-parse-v2)
+
+## Dedicated platform repositories
+
+- [douyin-api](https://github.com/a282504671-afk/douyin-api)
+- [xhs-api](https://github.com/a282504671-afk/xhs-api)
+- [kuaishou-api](https://github.com/a282504671-afk/kuaishou-api)
+- [tiktok-api](https://github.com/a282504671-afk/tiktok-api)
+- [Instagram-api](https://github.com/a282504671-afk/Instagram-api)
+- [Facebook-api](https://github.com/a282504671-afk/Facebook-api)
+- [X-Twitter-api](https://github.com/a282504671-afk/X-Twitter-api)
+- [bilibili-api](https://github.com/a282504671-afk/bilibili-api)
+- [AcFun-api](https://github.com/a282504671-afk/AcFun-api)
+- [tiktok-original-api](https://github.com/a282504671-afk/tiktok-original-api) — TikVid original-quality variant
+
 ## Endpoint
 
 ```text
